@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">Matru-Sneh Health</string>
     <string name="title_home">Home / ಮನೆ</string>
+    <string name="home_subtitle">Track every step of your journey with warmth and care / ನಿಮ್ಮ ಪ್ರಯಾಣವನ್ನು ಆರೈಕೆಗೂಡಿಸಿ</string>
     <string name="title_kick_counter">Kick Counter / ಮಗುವಿನ ಒದೆತ ಎಣಿಕೆ</string>
     <string name="title_checkup">Check-up / ತಪಾಸಣೆ</string>
     <string name="title_nutrition">Nutrition / ಪೌಷ್ಟಿಕಾಂಶ</string>

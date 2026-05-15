@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F5F5F5">
+    android:background="@color/background">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -17,7 +17,16 @@
             android:text="@string/title_home"
             android:textSize="32sp"
             android:textStyle="bold"
-            android:textColor="@android:color/black"
+            android:textColor="@color/primary_variant"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/home_subtitle"
+            android:textSize="16sp"
+            android:textColor="@color/primary_variant"
             android:gravity="center"
             android:layout_marginBottom="24dp" />
 
@@ -29,7 +38,9 @@
             android:layout_marginBottom="16dp"
             app:cardCornerRadius="16dp"
             app:cardElevation="6dp"
-            app:cardBackgroundColor="@android:color/white">
+            app:cardBackgroundColor="@color/card_kick"
+            app:strokeColor="@color/secondary"
+            app:strokeWidth="1dp">
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
@@ -37,7 +48,7 @@
                 android:text="@string/title_kick_counter"
                 android:textSize="24sp"
                 android:textStyle="bold"
-                android:textColor="#E91E63" />
+                android:textColor="@color/card_title_text" />
         </com.google.android.material.card.MaterialCardView>
 
         <!-- Check-up Button -->
@@ -48,7 +59,9 @@
             android:layout_marginBottom="16dp"
             app:cardCornerRadius="16dp"
             app:cardElevation="6dp"
-            app:cardBackgroundColor="@android:color/white">
+            app:cardBackgroundColor="@color/card_checkup"
+            app:strokeColor="@color/primary"
+            app:strokeWidth="1dp">
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
@@ -56,7 +69,7 @@
                 android:text="@string/title_checkup"
                 android:textSize="24sp"
                 android:textStyle="bold"
-                android:textColor="#2196F3" />
+                android:textColor="@color/card_title_text" />
         </com.google.android.material.card.MaterialCardView>
 
         <!-- Nutrition Button -->
@@ -67,7 +80,9 @@
             android:layout_marginBottom="16dp"
             app:cardCornerRadius="16dp"
             app:cardElevation="6dp"
-            app:cardBackgroundColor="@android:color/white">
+            app:cardBackgroundColor="@color/card_nutrition"
+            app:strokeColor="@color/secondary"
+            app:strokeWidth="1dp">
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
@@ -75,26 +90,7 @@
                 android:text="@string/title_nutrition"
                 android:textSize="24sp"
                 android:textStyle="bold"
-                android:textColor="#4CAF50" />
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Baby Growth Button -->
-        <com.google.android.material.card.MaterialCardView
-            android:id="@+id/cardBabyGrowth"
-            android:layout_width="match_parent"
-            android:layout_height="120dp"
-            android:layout_marginBottom="16dp"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="6dp"
-            app:cardBackgroundColor="@android:color/white">
-            <TextView
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:gravity="center"
-                android:text="@string/title_baby_growth"
-                android:textSize="24sp"
-                android:textStyle="bold"
-                android:textColor="#FF9800" />
+                android:textColor="@color/card_title_text" />
         </com.google.android.material.card.MaterialCardView>
 
         <!-- Danger Signs Button -->
@@ -105,7 +101,9 @@
             android:layout_marginBottom="16dp"
             app:cardCornerRadius="16dp"
             app:cardElevation="6dp"
-            app:cardBackgroundColor="#FFE0E0">
+            app:cardBackgroundColor="@color/card_danger"
+            app:strokeColor="@color/secondary"
+            app:strokeWidth="1dp">
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
@@ -113,7 +111,28 @@
                 android:text="@string/title_danger_signs"
                 android:textSize="24sp"
                 android:textStyle="bold"
-                android:textColor="#D32F2F" />
+                android:textColor="@color/card_title_text" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Baby Growth Button -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardBabyGrowth"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="@color/card_growth"
+            app:strokeColor="@color/primary"
+            app:strokeWidth="1dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="@string/title_baby_growth"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/card_title_text" />
         </com.google.android.material.card.MaterialCardView>
 
     </LinearLayout>
